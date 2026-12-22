@@ -45,6 +45,7 @@ packages=(
   procps
   wget
   ca-certificates
+  pemmican-server
 )
 
 if [ "$is_ubuntu" = true ]; then
