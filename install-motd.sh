@@ -46,6 +46,7 @@ packages=(
   wget
   ca-certificates
   pemmican-server
+  fail2ban
 )
 
 if [ "$is_ubuntu" = true ]; then
