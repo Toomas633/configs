@@ -98,6 +98,8 @@ if [ "$has_docker" = true ]; then
 fi
 
 SCRIPTS+=(
+  50-fail2ban
+  51-fail2ban_status
   60-pemmican
   90-updates-available
   91-release-upgrade
